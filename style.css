@@ -13,3 +13,18 @@ body {
 }
 
 
+/* unvisit link */
+a:link {
+    color: steelblue;
+    text-decoration: none;
+    font-weight:bold;
+}
+/* visited link */
+a:visited {
+    color: rebeccapurple;
+}
+
+/* hover*/
+a:hover{
+    text-decoration: underline;
+}
