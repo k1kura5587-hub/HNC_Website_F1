@@ -17,7 +17,45 @@ nav{
     width: fit-content;
 }
 
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
 
+.dropdown-content {
+    display: none;
+    position:absolute;
+    background-color: #F5DEB2;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #59029f;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.dropdown:hover 
+.dropdown-content,
+.dropdown:focus-within
+.dropdown-content{
+    display:block;
+}
+
+.dropdown-content a {
+    display:block;
+}
+
+.dropdown button {
+    background-color: #F5DEB2;
+    width: 200px;
+    padding: 5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #59029f;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: bold;
+    
+}
 
 .navbutton {
     background-color: #F5DEB2; 
