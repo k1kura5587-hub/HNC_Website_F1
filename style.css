@@ -44,6 +44,11 @@ nav{
     display:block;
 }
 
+.dropdown-content a:link,
+.dropdown-content a:visited{
+    color: #274862;
+}
+
 .dropdown button {
     background-color: #F5DEB2;
     width: 200px;
