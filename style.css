@@ -1,17 +1,20 @@
 body {
-    background-color: #000000; 
-    color: #1CE9E9;
+    background-color: #000000;
+    color: #1ce9e9;
     text-align: center;
     font-size: 16px;
     font-family: "Titillium Web", sans-serif;
     font-weight: 400;
     font-style: normal;
 }
-nav{
-    background-color: #F5DEB2;
+nav {
+    background-color: #1ce9e9;
     border-style: groove;
+    text-align: center;
+
+
 }
-.centregroup{
+.centregroup {
     margin-left: auto;
     margin-right: auto;
     width: fit-content;
@@ -24,73 +27,70 @@ nav{
 
 .dropdown-content {
     display: none;
-    position:absolute;
-    background-color: #F5DEB2;
+    position: absolute;
+    background-color: #000000;
     border-width: 5px;
     border-style: solid;
-    border-color: #59029f;
+    border-color: #1ce9e9
     border-radius: 10px;
     width: 200px;
 }
 
-.dropdown:hover 
-.dropdown-content,
-.dropdown:focus-within
-.dropdown-content{
-    display:block;
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
 }
 
 .dropdown-content a {
-    display:block;
+    display: block;
 }
 
 .dropdown-content a:link,
-.dropdown-content a:visited{
-    color: #274862;
+.dropdown-content a:visited {
+    color: #1ce9e9;
 }
 
 .dropdown button {
-    background-color: #F5DEB2;
+    background-color: #000000;
+    color: #1ce9e9;
     width: 200px;
     padding: 5px;
     border-width: 5px;
     border-style: solid;
-    border-color: #59029f;
+    border-color: #000000;
     border-radius: 10px;
     font-family: inherit;
     font-weight: bold;
-    
 }
 
 .navbutton {
-    background-color: #F5DEB2; 
+    background-color: #f5deb2;
     width: 200px;
     height: 25px;
     padding: 5px;
-    
+
     border-width: 1px;
     border-style: solid;
     border-color: #59029f;
     border-radius: 10px;
-    
+
     margin: 5px;
-    
+
     display: inline-block;
 }
 
-
 /* unvisit link */
 a:link {
-    color: #1CE9E9;
+    color: #1ce9e9;
     text-decoration: none;
-    font-weight:bold;
+    font-weight: bold;
 }
 /* visited link */
 a:visited {
-    color: #5E2F8E;
+    color: #5e2f8e;
 }
 
 /* hover*/
-a:hover{
+a:hover {
     text-decoration: underline;
 }
