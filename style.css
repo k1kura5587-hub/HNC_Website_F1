@@ -129,10 +129,10 @@ tr:nth-child(odd) {
 
 td a:link,
 td a:visited {
-    color: #1ce9e9
+    color: #1ce9e9;
 
 }
 
 ol {
-    list-style-position: inside
+    list-style-position: inside;
 }
