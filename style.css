@@ -99,3 +99,30 @@ a:hover {
 .michael-page {
    font-size: 20px;
 }
+
+/*adding drivers table*/
+
+caption{
+    font-size: larger;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+th,td {
+    border: 1px solid #1ce9e9;
+    padding: 10px;
+}
+
+th {
+    background-color: #1ce9e9;
+    color: #222222;
+}
+
+tr:nth-child(odd) {
+    background-color: #333333;
+}
