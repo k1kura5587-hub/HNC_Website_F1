@@ -135,4 +135,5 @@ td a:visited {
 
 ol {
     list-style-position: inside;
+    padding-left: 0px;
 }
