@@ -135,5 +135,16 @@ td a:visited {
 
 ol {
     list-style-position: inside;
-    padding-left: 0px;
+    padding-left: 1px;
+}
+
+footer {
+    background-color: #1ce9e9;
+    border-style: groove;
+     border-radius: 10px;
+    
+}
+
+footer p {
+    color: #000000;
 }
