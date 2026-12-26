@@ -113,6 +113,11 @@ table {
     margin-right: auto;
 }
 
+p{
+    max-width: 900px;
+    margin: auto;
+}
+
 th,td {
     border: 1px solid #1ce9e9;
     padding: 10px;
