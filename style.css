@@ -166,7 +166,8 @@ audio::webkit-media-controls-panel {  /*browser specific selector for chrome and
     background-color: #1ce9e9  
 }
 
-.car-image {
+.car-image,
+.team-image {
     display: block;
     margin: 20px auto;
     width: 100%;
