@@ -165,3 +165,10 @@ audio {
 audio::webkit-media-controls-panel {  /*browser specific selector for chrome and edge. firefox ignores*/
     background-color: #1ce9e9  
 }
+
+.car-image {
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    height: auto;
+}
