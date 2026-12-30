@@ -2,7 +2,7 @@ body {
     background-color: #000000;
     color: #1ce9e9;
     text-align: center;
-    font-size: 16px;
+    font-size: 18px;
     font-family: "Titillium Web", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -36,8 +36,10 @@ nav {
     width: 200px;
 }
 
-.dropdown:hover .dropdown-content,
-.dropdown:focus-within .dropdown-content {
+.dropdown:hover 
+.dropdown-content,
+.dropdown:focus-within 
+.dropdown-content {
     display: block;
 }
 
@@ -96,10 +98,6 @@ a:hover {
 
 }
 
-.michael-page {
-   font-size: 20px;
-}
-
 /*adding drivers table*/
 
 caption{
@@ -146,7 +144,8 @@ ol {
 footer {
     background-color: #1ce9e9;
     border-style: groove;
-     border-radius: 10px;
+    border-radius: 10px;
+    margin-top: 40px;
     
 }
 
