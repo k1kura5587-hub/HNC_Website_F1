@@ -176,6 +176,12 @@ audio::webkit-media-controls-panel {  /*browser specific selector for chrome and
     background-color: #1ce9e9  
 }
 
+.cars {
+    width: auto;
+    height: auto;
+}
+
+
 .car-image,
 .driver-image,
 .team-image {
