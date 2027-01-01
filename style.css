@@ -1,5 +1,5 @@
 body {
-    background-color: #000000;
+    background-color: #202020;
     color: #1ce9e9;
     text-align: center;
     font-size: 18px;
@@ -28,7 +28,7 @@ nav {
 .dropdown-content {
     display: none;
     position: absolute;
-    background-color: #000000;
+    background-color: #202020;
     border-width: 5px;
     border-style: solid;
     border-color: #1ce9e9;
@@ -53,13 +53,13 @@ nav {
 }
 
 .dropdown button {
-    background-color: #000000;
+    background-color: #202020;
     color: #1ce9e9;
     width: 200px;
     padding: 5px;
     border-width: 5px;
     border-style: solid;
-    border-color: #000000;
+    border-color: #202020;
     border-radius: 10px;
     font-family: inherit;
     font-weight: bold;
@@ -100,13 +100,13 @@ a:hover {
 /* footer links */
 footer a:link,
 footer a:visited {
-    color: #000000;
+    color: #202020;
 }
 
 /*nav button links */
 a.navbutton:link,
 a.navbutton:visited {
-    color: #000000;
+    color: #202020;
 }
 
 /*adding drivers table*/
@@ -161,7 +161,7 @@ footer {
 }
 
 footer p {
-    color: #000000;
+    color: #202020;
 }
 
 audio {
@@ -191,7 +191,7 @@ form {
 
 input[type="submit"] {
     background-color: #1ce9e9;
-    color: #000000;
+    color: #202020;
     border: none;
     border-radius: 10px;
     padding: 5px 15px;
