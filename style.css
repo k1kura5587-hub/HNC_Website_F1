@@ -81,21 +81,32 @@ nav {
     display: inline-block;
 }
 
-/* unvisit link */
+/* unvisited kink */
 a:link {
     color: #1ce9e9;
-    text-decoration: none;
     font-weight: bold;
 }
-/* visited link */
+
+/*visited link*/
 a:visited {
-    color: #5e2f8e;
+    color: #1ce9e9; 
 }
 
-/* hover*/
+/*hover*/
 a:hover {
     text-decoration: underline;
+}
 
+/* footer links */
+footer a:link,
+footer a:visited {
+    color: #000000;
+}
+
+/*nav button links */
+a.navbutton:link,
+a.navbutton:visited {
+    color: #000000;
 }
 
 /*adding drivers table*/
