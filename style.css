@@ -177,8 +177,8 @@ audio::webkit-media-controls-panel {  /*browser specific selector for chrome and
 }
 
 .cars {
-    width: auto;
-    height: auto;
+    width: 480px;
+    height: 270px;
 }
 
 
