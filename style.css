@@ -147,7 +147,8 @@ td a:visited {
 
 }
 
-ol {
+ol,
+ul {
     list-style-position: inside;
     padding-left: 1px;
 }
